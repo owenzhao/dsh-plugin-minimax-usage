@@ -30,6 +30,12 @@ The numbers come from MiniMax's `GET https://api.minimaxi.com/v1/coding_plan/rem
 every 60 seconds and refreshed the moment the card opens. The current model comes from the
 session's own `modelSelection` projection, so the chip follows a manual model switch at once.
 
+When the window rolls over, the plugin asks for a fresh quota at that exact moment, so the
+countdown jumps straight to the new window instead of parking at zero. The card also always
+names the plan's own limit: the daily reset cuts the last window of the day short (the one
+starting at 20:00 ends at midnight, so the API reports four hours), but the plan is still a
+five-hour limit.
+
 ## Install
 
 The plugin reads `MINIMAX_CN_API_KEY` from the DSH credential seam — the same key the
