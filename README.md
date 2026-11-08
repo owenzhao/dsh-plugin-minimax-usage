@@ -20,7 +20,8 @@ gap:
   周限额            无限制
   ```
 
-**On any other model** the chip stays but changes shape: dashed border, dimmed text, and the
+**On any other model** the chip stays but changes shape: dashed border, secondary text as deep as
+the model name beside it, and the
 countdown to the next reset (`1小时55分`) in place of the spent percentage. The card gains a
 "当前模型" row and says that the limit is not moving — because it is not: that route does not
 spend the MiniMax plan. So while you work on a third-party model you can still see when the
