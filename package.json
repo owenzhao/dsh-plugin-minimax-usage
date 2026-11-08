@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-minimax-usage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MiniMax 用量徽章：在 DSH 输入框的模型名旁显示 5 小时限额与周限额，点开看明细。",
   "type": "module",
   "main": "lib/index.js",
