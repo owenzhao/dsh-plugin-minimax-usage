@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MiniMax usage">
+  <defs>
+    <linearGradient id="mu-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f2703c"/>
+      <stop offset="1" stop-color="#b23a1c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#mu-bg)"/>
+  <path d="M14 40.5a4.5 4.5 0 0 1 4.5-4.5h27a4.5 4.5 0 0 1 0 9h-27a4.5 4.5 0 0 1-4.5-4.5Z" fill="#ffffff" fill-opacity="0.35"/>
+  <path d="M14 27.5a4.5 4.5 0 0 1 4.5-4.5h18a4.5 4.5 0 0 1 0 9h-18a4.5 4.5 0 0 1-4.5-4.5Z" fill="#ffffff" fill-opacity="0.72"/>
+  <path d="M14 15a4.5 4.5 0 0 1 4.5-4.5h9a4.5 4.5 0 0 1 0 9h-9A4.5 4.5 0 0 1 14 15Z" fill="#ffffff"/>
+</svg>

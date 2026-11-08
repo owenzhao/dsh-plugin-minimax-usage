@@ -1,0 +1,3 @@
+- insert:
+    - id: minimax-usage
+      name: dsh-plugin-minimax-usage
