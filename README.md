@@ -1,5 +1,7 @@
 # dsh-plugin-minimax-usage
 
+> [DSH Plugins](https://owenzhao.github.io/dsh-plugins/) · my DeepSeek Harness plugin collection
+
 Show MiniMax usage next to the model name in the DSH composer.
 
 English | [中文](README.zh.md)

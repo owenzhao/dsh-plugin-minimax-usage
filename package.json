@@ -38,5 +38,13 @@
     "client": {
       "platform": "web"
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owenzhao/dsh-plugin-minimax-usage.git"
+  },
+  "homepage": "https://github.com/owenzhao/dsh-plugin-minimax-usage#readme",
+  "bugs": {
+    "url": "https://github.com/owenzhao/dsh-plugin-minimax-usage/issues"
   }
 }

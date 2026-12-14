@@ -1,5 +1,7 @@
 # dsh-plugin-minimax-usage
 
+> [DSH 插件总览](https://owenzhao.github.io/dsh-plugins/) · 我的 DeepSeek Harness 插件合集
+
 在 DSH 输入框的模型名旁显示 MiniMax 用量。
 
 English | [中文](README.zh.md)
