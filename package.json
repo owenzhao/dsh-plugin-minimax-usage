@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-minimax-usage",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MiniMax 用量徽章：在 DSH 输入框的模型名旁显示 5 小时限额与周限额，点开看明细。",
   "type": "module",
   "main": "lib/index.js",
@@ -8,6 +8,7 @@
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
     "./package.json": "./package.json"
   },
   "files": [
@@ -16,7 +17,8 @@
     "cordis.patch.yml",
     "README.md",
     "README.zh.md",
-    "LICENSE"
+    "LICENSE",
+    "locale"
   ],
   "keywords": [
     "deepseek-harness",

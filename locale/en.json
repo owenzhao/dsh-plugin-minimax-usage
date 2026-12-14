@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MiniMax usage",
+    "description": "Show MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits."
+  }
+}
