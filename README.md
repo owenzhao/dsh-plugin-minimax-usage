@@ -1,4 +1,4 @@
-# dsh-plugin-minimax-usage
+# @owenzhao/dsh-minimax-usage
 
 [简体中文](./README.zh.md) | English
 
@@ -59,7 +59,7 @@ Then add the plugin to the profile's bundles:
 {
   "dsh": {
     "profile": {
-      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "dsh-plugin-minimax-usage"]
+      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "@owenzhao/dsh-minimax-usage"]
     }
   }
 }
@@ -77,7 +77,7 @@ Restart the DSH desktop app; the chip appears left of the model name in the comp
 | `credentialRef` | `MINIMAX_CN_API_KEY` | Credential reference holding the key |
 
 ```yaml
-- name: dsh-plugin-minimax-usage
+- name: "@owenzhao/dsh-minimax-usage"
   config:
     pollIntervalMs: 30000
 ```
