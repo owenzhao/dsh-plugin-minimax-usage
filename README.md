@@ -45,25 +45,14 @@ five-hour limit.
 
 ## Install
 
+```sh
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-minimax-usage
+```
+
+Or open **Plugins → Install** in DSH and enter the package name.
+
 The plugin reads `MINIMAX_CN_API_KEY` from the DSH credential seam — the same key the
 `minimax-cn` provider route uses, stored in `~/.dsh/.credentials.yaml`.
-
-```bash
-cd ~/.dsh/profiles/desktop
-pnpm add link:/absolute/path/to/dsh-plugin-minimax-usage
-```
-
-Then add the plugin to the profile's bundles:
-
-```json
-{
-  "dsh": {
-    "profile": {
-      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "@owenzhao_is_here/dsh-minimax-usage"]
-    }
-  }
-}
-```
 
 Restart the DSH desktop app; the chip appears left of the model name in the composer.
 

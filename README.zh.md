@@ -40,25 +40,14 @@ MiniMax 编程套餐的额度不在 DSH 的会话日志里，所以切换到 Min
 
 ## 安装
 
+```sh
+dsh plugin --profile <profile> add @owenzhao_is_here/dsh-minimax-usage
+```
+
+也可以在 DSH 里打开 **插件 → 安装**，输入这个包名。
+
 插件需要 DSH 凭据缝里的 `MINIMAX_CN_API_KEY`（就是 `~/.dsh/.credentials.yaml` 里那把 key，
 和 `minimax-cn` 这条 provider 路由用的是同一把）。
-
-```bash
-cd ~/.dsh/profiles/desktop
-pnpm add link:/absolute/path/to/dsh-plugin-minimax-usage
-```
-
-然后把插件加进 profile 的 bundle：
-
-```json
-{
-  "dsh": {
-    "profile": {
-      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "@owenzhao_is_here/dsh-minimax-usage"]
-    }
-  }
-}
-```
 
 重启 DSH 桌面端后，输入框右侧、模型名左边会出现徽章。
 
