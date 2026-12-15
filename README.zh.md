@@ -1,4 +1,4 @@
-# @owenzhao/dsh-minimax-usage
+# @owenzhao_is_here/dsh-minimax-usage
 
 简体中文 | [English](./README.md)
 
@@ -54,7 +54,7 @@ pnpm add link:/absolute/path/to/dsh-plugin-minimax-usage
 {
   "dsh": {
     "profile": {
-      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "@owenzhao/dsh-minimax-usage"]
+      "bundles": ["@deepseek-ai/dsh-base", "@deepseek-ai/dsh-web-app", "@owenzhao_is_here/dsh-minimax-usage"]
     }
   }
 }
@@ -72,7 +72,7 @@ pnpm add link:/absolute/path/to/dsh-plugin-minimax-usage
 | `credentialRef` | `MINIMAX_CN_API_KEY` | 取 key 的凭据引用名 |
 
 ```yaml
-- name: "@owenzhao/dsh-minimax-usage"
+- name: "@owenzhao_is_here/dsh-minimax-usage"
   config:
     pollIntervalMs: 30000
 ```
