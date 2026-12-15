@@ -1,10 +1,14 @@
 # dsh-plugin-minimax-usage
 
+[简体中文](./README.zh.md) | English
+
 > [DSH Plugins](https://owenzhao.github.io/dsh-plugins/) · my DeepSeek Harness plugin collection
 
 Show MiniMax usage next to the model name in the DSH composer.
 
-English | [中文](README.zh.md)
+![The MiniMax usage chip in the DSH composer with its details card open](docs/screenshot.png)
+
+*Real macOS app screenshot: the MiniMax usage chip and details card.*
 
 ## What it does
 

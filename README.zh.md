@@ -1,10 +1,14 @@
 # dsh-plugin-minimax-usage
 
+简体中文 | [English](./README.md)
+
 > [DSH 插件总览](https://owenzhao.github.io/dsh-plugins/) · 我的 DeepSeek Harness 插件合集
 
 在 DSH 输入框的模型名旁显示 MiniMax 用量。
 
-English | [中文](README.zh.md)
+![DSH 输入框里的 MiniMax 用量徽章和展开的明细卡片](docs/screenshot.png)
+
+*macOS 真机截图：MiniMax 用量徽章与明细。*
 
 ## 它做什么
 
