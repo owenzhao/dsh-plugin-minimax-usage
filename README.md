@@ -36,6 +36,7 @@ MiniMax window refills and switch back.
 The numbers come from MiniMax's `GET https://api.minimaxi.com/v1/coding_plan/remains`, polled
 every 60 seconds and refreshed the moment the card opens. The current model comes from the
 session's own `modelSelection` projection, so the chip follows a manual model switch at once.
+If DSH's process-wide proxy refuses the connection, the quota request retries once directly.
 
 When the window rolls over, the plugin asks for a fresh quota at that exact moment, so the
 countdown jumps straight to the new window instead of parking at zero. The card also always
