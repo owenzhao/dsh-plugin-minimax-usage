@@ -1,6 +1,6 @@
 {
   "name": "@owenzhao_is_here/dsh-minimax-usage",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Shows MiniMax usage next to the model name in the DSH composer: the 5-hour and weekly limits.",
   "type": "module",
   "main": "lib/index.js",
